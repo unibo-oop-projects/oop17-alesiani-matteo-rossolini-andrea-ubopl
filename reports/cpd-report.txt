@@ -1,0 +1,51 @@
+Found a 6 line (56 tokens) duplication in the following files: 
+Starting at line 29 of /home/danysk/git/oop17-alesiani-matteo-rossolini-andrea-ubopl/src/utilities/Parse.java
+Starting at line 43 of /home/danysk/git/oop17-alesiani-matteo-rossolini-andrea-ubopl/src/utilities/Parse.java
+
+	public static final Function<String, BuildableImpl> PARSING_BUILDABLE_TILE_BOARD = value -> {
+						List<String> record = getPlittingList(value);
+						
+						Integer positionTile = Integer.parseInt(record.get(0));
+						Integer price = Integer.parseInt(record.get(1));
+						Integer mortgage = Integer.parseInt(record.get(2));
+=====================================================================
+Found a 11 line (53 tokens) duplication in the following files: 
+Starting at line 34 of /home/danysk/git/oop17-alesiani-matteo-rossolini-andrea-ubopl/src/controller/SoundController.java
+Starting at line 63 of /home/danysk/git/oop17-alesiani-matteo-rossolini-andrea-ubopl/src/controller/SoundController.java
+
+			clip.open(ais);
+		} catch (IOException e) {
+			e.printStackTrace();
+		} catch (LineUnavailableException e) {
+			e.printStackTrace();
+		} catch (UnsupportedAudioFileException e) {
+			e.printStackTrace();
+		}
+		
+		new Thread() {
+			public void run() {
+=====================================================================
+Found a 2 line (53 tokens) duplication in the following files: 
+Starting at line 129 of /home/danysk/git/oop17-alesiani-matteo-rossolini-andrea-ubopl/src/model/ModelImpl.java
+Starting at line 131 of /home/danysk/git/oop17-alesiani-matteo-rossolini-andrea-ubopl/src/model/ModelImpl.java
+
+				}else if(tile.getTileType() == TileTypes.BUILDABLE){
+					consequenceRet = this.factory(player.getPopertiesByColor().get(((Obtainable) tile).getColorOf()).size() == ((Obtainable) tile).getColorOf().getNumTiles(), ((Obtainable) tile), 2);
+=====================================================================
+Found a 4 line (50 tokens) duplication in the following files: 
+Starting at line 44 of /home/danysk/git/oop17-alesiani-matteo-rossolini-andrea-ubopl/src/view/gameDialog/SettingsDialog.java
+Starting at line 66 of /home/danysk/git/oop17-alesiani-matteo-rossolini-andrea-ubopl/src/view/gameDialog/SettingsDialog.java
+
+		final Button musicButton = new Button();
+		musicButton.setGraphic(sound.isMusicMute()
+				? IconLoader.getLoader().getImageFromPath(ClassicType.Other.GENERALOTHERIMAGEMAP.getNoMusicImage())
+				: IconLoader.getLoader().getImageFromPath(ClassicType.Other.GENERALOTHERIMAGEMAP.getMusicImage()));
+=====================================================================
+Found a 4 line (50 tokens) duplication in the following files: 
+Starting at line 51 of /home/danysk/git/oop17-alesiani-matteo-rossolini-andrea-ubopl/src/view/gameDialog/SettingsDialog.java
+Starting at line 73 of /home/danysk/git/oop17-alesiani-matteo-rossolini-andrea-ubopl/src/view/gameDialog/SettingsDialog.java
+
+		final Button soundButton = new Button();
+		soundButton.setGraphic(sound.isSoundMute()
+				? IconLoader.getLoader().getImageFromPath(ClassicType.Other.GENERALOTHERIMAGEMAP.getNoSoundImage())
+				: IconLoader.getLoader().getImageFromPath(ClassicType.Other.GENERALOTHERIMAGEMAP.getSoundImage()));
